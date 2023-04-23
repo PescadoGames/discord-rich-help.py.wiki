@@ -3,7 +3,7 @@ discord_rich_help.RichHelpCommand
 
 .. code::
 
-    class discord_rich_help.RichHelpCommand(*, embed_color=<class 'discord.Colour.blurple()'>)
+    class discord_rich_help.RichHelpCommand(*, embed_color=<'discord.Colour.blurple()'>)
 
 | A class for a rich help command.
 | This is a subclass of `discord.HelpCommand <https://discordpy.readthedocs.io/en/stable/ext/commands/api.html?highlight=commands%20bot#helpcommand>`_ and `discord.ext.commands.Cog <https://discordpy.readthedocs.io/en/stable/ext/commands/api.html?highlight=commands%20bot#cog>`_ .
