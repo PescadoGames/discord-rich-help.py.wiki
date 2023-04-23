@@ -23,6 +23,3 @@ embed_color
 An embed color for help commands.
  **Type:**
     Union[`discord.Colour <https://discordpy.readthedocs.io/en/stable/api.html#discord.Colour>`_, `int <https://docs.python.org/3/library/functions.html#int>`_]
-
-|
-*Copyright © 2023 PescadoGames. All Rights Reserved.*
